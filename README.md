@@ -18,7 +18,7 @@
 - 👨‍💻 Analista Programador | Est. Ing. Informática  
 - 🚀 Construyendo soluciones full-stack; practicando Cloud & Arquitectura  
 - 🤝 Abierto a colaborar en OSS & startups  
-- ✨ *May the **source** be with you*  
+- ✨ *May the Code **source** be with you*  
 - 🔗 **LinkedIn:** [kevin-stuardo](https://www.linkedin.com/in/kevin-alexander-ignacio-stuardo-novoa-44b82620a/)
 
 ---
